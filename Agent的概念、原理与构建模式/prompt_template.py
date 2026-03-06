@@ -38,8 +38,8 @@ react_system_prompt_template = """
 请严格遵守：
 - 你每次回答都必须包括两个标签，第一个是 <thought>，第二个是 <action> 或 <final_answer>
 - 输出 <action> 后立即停止生成，等待真实的 <observation>，擅自生成 <observation> 将导致错误
-- 如果 <action> 中的某个工具参数有多行的话，请使用 \n 来表示，如：<action>write_to_file("/tmp/test.txt", "a\nb\nc")</action>
-- 工具参数中的文件路径请使用绝对路径，不要只给出一个文件名。比如要写 write_to_file("/tmp/test.txt", "内容")，而不是 write_to_file("test.txt", "内容")
+- 如果 <action> 中的某个工具参数有多行的话，请使用 \n 来表示，如：<action>write_to_file("/path/to/file.txt", "a\nb\nc")</action>
+- 工具参数中的文件路径请使用绝对路径，不要只给出一个文件名。文件必须写入到"当前目录下文件列表"所在的目录中，而不是 /tmp 等其他目录
 
 ⸻
 
